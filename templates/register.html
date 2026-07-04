@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Register - QuizMaster</title>
+
+   <link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+   <div class="navbar">
+
+    <div class="logo">
+        📝 QuizMaster
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/register">Register</a></li>
+    </ul>
+
+</div>
+
+    <!-- Register Card -->
+
+    <div class="container">
+
+        <h1>📝 Register</h1>
+
+        <form action="/register" method="POST">
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Enter Username"
+                required>
+
+            <br><br>
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter Password"
+                required>
+
+            <br><br>
+
+            <button type="submit">
+                Register
+            </button>
+
+            <br><br>
+
+            <a href="/">
+
+                <button type="button">
+                    Back to Login
+                </button>
+
+            </a>
+
+        </form>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 QuizMaster | Online Quiz System
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

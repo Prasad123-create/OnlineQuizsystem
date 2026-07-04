@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>QuizMaster - Home</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+   <div class="navbar">
+
+    <div class="logo">
+        📝 QuizMaster
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="/home">Home</a></li>
+
+        <li><a href="/scores">Scores</a></li>
+
+        <li><a href="/logout">Logout</a></li>
+
+    </ul>
+
+</div>
+    <!-- Main Content -->
+
+    <div class="container">
+
+        <h1>Welcome, {{ username }} 👋</h1>
+
+        <p class="subtitle">
+            Test your programming knowledge and track your progress.
+        </p>
+
+        <br><br>
+
+        <div class="button-group">
+
+            <a href="/quiz">
+                <button>🚀 Start Quiz</button>
+            </a>
+
+            <a href="/scores">
+                <button>📊 View Scores</button>
+            </a>
+
+            <a href="/leaderboard">
+                <button>🏆 Leaderboard</button>
+            </a>
+
+            <a href="/admin">
+                <button>⚙️ Admin Dashboard</button>
+            </a>
+
+            <a href="/logout">
+                <button>🚪 Logout</button>
+            </a>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>
+            © 2026 QuizMaster | Online Quiz System
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

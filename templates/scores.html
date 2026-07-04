@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>My Scores</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📊 My Scores</h1>
+
+    <table>
+
+        <tr>
+            <th>S.No</th>
+            <th>Score</th>
+        </tr>
+
+        {% for score in scores %}
+
+        <tr>
+
+            <td>{{ loop.index }}</td>
+
+            <td>{{ score[0] }}/15</td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="/home">
+        <button>🏠Back to Home</button>
+    </a>
+
+</div>
+
+</body>
+
+</html>

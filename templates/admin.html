@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+    <div class="logo">
+        📝 QuizMaster
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="/home">Home</a></li>
+
+        <li><a href="/scores">Scores</a></li>
+
+        <li><a href="/logout">Logout</a></li>
+
+    </ul>
+
+</div>
+
+    <!-- Main Content -->
+
+    <div class="container">
+
+        <h1>⚙️ Admin Dashboard</h1>
+
+        <p class="subtitle">
+            Manage quiz questions and monitor user activities.
+        </p>
+
+        <br><br>
+
+        <div class="button-group">
+
+            <a href="/add_question">
+                <button>
+                    ➕ Add Question
+                </button>
+            </a>
+
+            <a href="/view_questions">
+                <button>
+                    📋 View Questions
+                </button>
+            </a>
+
+            <a href="/leaderboard">
+                <button>
+                    🏆 View Leaderboard
+                </button>
+            </a>
+
+            <a href="/home">
+                <button>
+                    🏠 Back to Home
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 QuizMaster Admin Panel
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>QuizMaster</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+   <div class="navbar">
+
+    <div class="logo">
+        🎓 QuizMaster
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="/home">Home</a></li>
+
+        <li><a href="/scores">Scores</a></li>
+
+        <li><a href="/logout">Logout</a></li>
+
+    </ul>
+
+</div>
+    <!-- Quiz Container -->
+
+
+
+<div class="quiz-container">
+
+<h1 class="quiz-title">
+    🧠 Online Quiz System
+</h1>
+
+<h2 class="level-title">
+    Basic Level
+</h2>
+
+<form action="/result" method="POST">
+
+
+   <div class="easy">
+
+    <div class="question">
+
+    <h3>1. Who created Python?</h3>
+
+    <label>
+        <input type="radio" name="q1" value="a">
+        James Gosling
+    </label>
+
+    <label>
+        <input type="radio" name="q1" value="b">
+        Guido van Rossum
+    </label>
+
+    <label>
+        <input type="radio" name="q1" value="c">
+        Dennis Ritchie
+    </label>
+
+</div>
+
+    <div class="question">
+
+    <h3>2. HTML stands for?</h3>
+
+    <label>
+        <input type="radio" name="q2" value="a">
+        Hyper Text Markup Language
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="b">
+        High Text Machine Language
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="c">
+        Home Tool Markup Language
+    </label>
+
+</div>
+
+    <div class="question">
+
+    <h3>3. CSS is used for?</h3>
+
+    <label>
+        <input type="radio" name="q3" value="a">
+        Styling Web Pages
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="b">
+        Database Management
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="c">
+        Operating System
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>4. Which language is used with Flask?</h3>
+
+    <label>
+        <input type="radio" name="q4" value="a">
+        Python
+    </label>
+
+    <label>
+        <input type="radio" name="q4" value="b">
+        Java
+    </label>
+
+    <label>
+        <input type="radio" name="q4" value="c">
+        C++
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>5. What does SQL stand for?</h3>
+
+    <label>
+        <input type="radio" name="q5" value="a">
+        Structured Query Language
+    </label>
+
+    <label>
+        <input type="radio" name="q5" value="b">
+        Simple Question Language
+    </label>
+
+    <label>
+        <input type="radio" name="q5" value="c">
+        System Query Logic
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>6. Which database are we using in this project?</h3>
+
+    <label>
+        <input type="radio" name="q6" value="a">
+        SQLite
+    </label>
+
+    <label>
+        <input type="radio" name="q6" value="b">
+        Oracle
+    </label>
+
+    <label>
+        <input type="radio" name="q6" value="c">
+        MongoDB
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>7. Which function fetches one record from database?</h3>
+
+    <label>
+        <input type="radio" name="q7" value="a">
+        fetchone()
+    </label>
+
+    <label>
+        <input type="radio" name="q7" value="b">
+        get()
+    </label>
+
+    <label>
+        <input type="radio" name="q7" value="c">
+        fetch()
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>8. Which keyword is used to create a function in Python?</h3>
+
+    <label>
+        <input type="radio" name="q8" value="a">
+        function
+    </label>
+
+    <label>
+        <input type="radio" name="q8" value="b">
+        def
+    </label>
+
+    <label>
+        <input type="radio" name="q8" value="c">
+        create
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>9. Which decorator is used for Flask routes?</h3>
+
+    <label>
+        <input type="radio" name="q9" value="a">
+        @app.route()
+    </label>
+
+    <label>
+        <input type="radio" name="q9" value="b">
+        @route()
+    </label>
+
+    <label>
+        <input type="radio" name="q9" value="c">
+        @flask()
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>10. Session is used for?</h3>
+
+    <label>
+        <input type="radio" name="q10" value="a">
+        Storing User Data
+    </label>
+
+    <label>
+        <input type="radio" name="q10" value="b">
+        Styling
+    </label>
+
+    <label>
+        <input type="radio" name="q10" value="c">
+        Database Creation
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>11. SQL command used to retrieve data?</h3>
+
+    <label>
+        <input type="radio" name="q11" value="a">
+        SELECT
+    </label>
+
+    <label>
+        <input type="radio" name="q11" value="b">
+        INSERT
+    </label>
+
+    <label>
+        <input type="radio" name="q11" value="c">
+        DELETE
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>12. Primary Key should be?</h3>
+
+    <label>
+        <input type="radio" name="q12" value="a">
+        Unique
+    </label>
+
+    <label>
+        <input type="radio" name="q12" value="b">
+        Duplicate
+    </label>
+
+    <label>
+        <input type="radio" name="q12" value="c">
+        Empty
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>13. Which function saves database changes?</h3>
+
+    <label>
+        <input type="radio" name="q13" value="a">
+        commit()
+    </label>
+
+    <label>
+        <input type="radio" name="q13" value="b">
+        save()
+    </label>
+
+    <label>
+        <input type="radio" name="q13" value="c">
+        store()
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>14. Flask belongs to which language?</h3>
+
+    <label>
+        <input type="radio" name="q14" value="a">
+        Python
+    </label>
+
+    <label>
+        <input type="radio" name="q14" value="b">
+        Java
+    </label>
+
+    <label>
+        <input type="radio" name="q14" value="c">
+        PHP
+    </label>
+
+</div>
+
+<div class="question">
+
+    <h3>15. SQLite is a?</h3>
+
+    <label>
+        <input type="radio" name="q15" value="a">
+        Database
+    </label>
+
+    <label>
+        <input type="radio" name="q15" value="b">
+        Framework
+    </label>
+
+    <label>
+        <input type="radio" name="q15" value="c">
+        Programming Language
+    </label>
+
+</div>
+
+<br>
+
+<button class="submit-btn" type="submit">
+    Submit Quiz
+</button>
+
+</form>
+
+</div>
+
+<footer>
+
+    <p>
+        © 2026 QuizMaster | Online Quiz System
+    </p>
+
+</footer>
+
+</body>
+</html>

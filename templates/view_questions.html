@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>View Questions - QuizMaster</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            📝 QuizMaster
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/admin">Admin</a></li>
+            <li><a href="/add_question">Add Question</a></li>
+            <li><a href="/home">Home</a></li>
+        </ul>
+
+    </div>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <h1>📋 All Questions</h1>
+
+       <table>
+
+    <tr>
+        <th>ID</th>
+        <th>Question</th>
+        <th>Correct Answer</th>
+    </tr>
+
+    {% for q in questions %}
+    <tr>
+        <td>{{ q[0] }}</td>
+        <td>{{ q[1] }}</td>
+        <td>{{ q[5] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+        <br>
+
+        <center>
+
+            <a href="/admin">
+                <button>⬅ Back to Admin</button>
+            </a>
+
+        </center>
+
+    </div>
+
+    
+    <footer>
+
+        <p>
+            © 2026 QuizMaster Admin Panel
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

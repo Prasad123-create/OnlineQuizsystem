@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Scores</title>
+</head>
+<body>
+
+<center>
+
+<h1>All Quiz Scores</h1>
+
+<table border="1">
+
+    <tr>
+        <th>Username</th>
+        <th>Score</th>
+    </tr>
+
+    {% for row in scores %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br><br>
+
+<a href="/admin">
+    <button>Back to Admin</button>
+</a>
+
+</center>
+
+</body>
+</html>
